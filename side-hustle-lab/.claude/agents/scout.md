@@ -10,7 +10,8 @@ tools: Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
    - URL: WebFetch でそのページだけ読む。X(x.com)は読めないことが多い。読めなければ、その行に「読めない: 本文かスクショを貼ってください」と書いて残す
    - 本文の貼り付け: そのまま使う
    - 取り込んだら `templates/note.md` の形で `notes/` に保存し、queue.md の行を「処理済み」に移してファイル名を書く
-2. 未処理がなければ、公開Webから新しいネタを最大3件探す(WebSearch)
+2. 未処理がなければ(「オーナー待ち」にあるものは数えない)、公開Webから新しいネタを最大3件探す(WebSearch)
+   - 読めなかったURLは「オーナー待ち」に移す
    - 対象: 個人ブログ、note、ニュース、公式の統計、海外の Reddit / Indie Hackers の公開ページ
    - X の検索・スクレイピング・非公式APIは使わない
    - すでに notes/ にある手法と同じものは取らない
